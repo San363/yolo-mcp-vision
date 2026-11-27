@@ -199,6 +199,6 @@ Screenshots of the dashboard help enormously.
 ## 🔗 Quick Links
 
 - **Download:** https://github.com/San363/yolo-mcp-vision/releases
-- **Source code and issue tracker:** https://github.com/San363/yolo-mcp-vision
+- **Source code and issue tracker:** https://github.com/San363/yolo-mcp-vision/releases
 
 Keywords: artificial-intelligence, computer-vision, fastapi, llm-agents, mcp, model-context-protocol, object-detection, react, real-time, ultralytics, websocket, yolo
